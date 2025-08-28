@@ -2,7 +2,7 @@
 
 This comprehensive guide will walk you through the complete installation and deployment process for the Grozzery multi-vendor grocery delivery platform.
 
-## 📋 **Table of Contents**
+## **Table of Contents**
 
 1. [System Requirements](#system-requirements)
 2. [Local Development Setup](#local-development-setup)
@@ -60,7 +60,7 @@ php-zip
 
 ---
 
-## 🛠️ **Local Development Setup**
+## **Local Development Setup**
 
 ### **Step 1: Clone the Repository**
 ```bash
@@ -159,7 +159,7 @@ composer run dev
 
 ---
 
-## 🌐 **Production Deployment**
+## **Production Deployment**
 
 ### **Option 1: Traditional VPS/Server Deployment**
 
