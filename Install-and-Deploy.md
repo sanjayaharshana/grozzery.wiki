@@ -17,7 +17,7 @@ This comprehensive guide will walk you through the complete installation and dep
 
 ---
 
-## 🖥️ **System Requirements**
+## **System Requirements**
 
 ### **Minimum Requirements**
 - **PHP**: 8.2 or higher
